@@ -50,7 +50,7 @@ export default function ContactPage() {
     {
       id: "whatsapp",
       name: "WhatsApp",
-      href: "https://chat.whatsapp.com/DM8LKIHoTcnCp9MGWVwSgt?s=cl&p=a&ilr=1",
+      href: "https://chat.whatsapp.com/BAtnjdukH6RDaXME12mjL1?s=cl&p=a&iam=2",
       subtitle: "Join the main community",
       brandClass: "",
       icon: (
@@ -210,7 +210,7 @@ export default function ContactPage() {
                       href={s.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center justify-between w-full bg-white rounded-xl px-4 py-3 shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gdsc-blue"
+                      className="flex items-center justify-between w-full bg-white rounded-xl px-4 py-3 shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5 focus:outline-none fo[...]
                     >
                       <div className="flex items-center gap-3">
                         <div
@@ -303,7 +303,7 @@ export default function ContactPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a
-                  href="https://chat.whatsapp.com/DM8LKIHoTcnCp9MGWVwSgt?s=cl&p=a&ilr=1"
+                  href="https://chat.whatsapp.com/BAtnjdukH6RDaXME12mjL1?s=cl&p=a&iam=2"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-gdsc-blue text-white px-8 py-4 rounded-lg hover:bg-blue-600 transition-all duration-300 font-medium transform hover:scale-105"
