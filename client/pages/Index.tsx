@@ -32,7 +32,7 @@ export default function Index() {
     <div className="min-h-screen">
       <SEO
         title="Home"
-        description="Welcome to Google Developer Groups on Campus IET DAVV. Join our vibrant community of 500+ members, attend 50+ events, and work on 20+ projects. Building the future one developer at a time."
+        description="Welcome to Google Developer Groups on Campus IET DAVV. Join our vibrant community of 3000+ members, attend 70+ events, and work on 35+ projects. Building the future one developer at a time."
         keywords="GDGoC IET DAVV, Google Developer Groups, programming community, tech events, student developers, coding workshops, IET DAVV, Indore, technology, innovation"
       />
 
