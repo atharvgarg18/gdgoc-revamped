@@ -24,19 +24,19 @@ export default function About() {
 
   const stats = [
     {
-      number: "500+",
+      number: "3000+",
       label: "Active Members",
       color: "text-gdsc-blue",
       bgColor: "from-blue-500 to-blue-600",
     },
     {
-      number: "50+",
+      number: "70+",
       label: "Events Hosted",
       color: "text-gdsc-red",
       bgColor: "from-red-500 to-red-600",
     },
     {
-      number: "20+",
+      number: "35+",
       label: "Projects Built",
       color: "text-gdsc-yellow",
       bgColor: "from-yellow-500 to-yellow-600",
