@@ -210,7 +210,7 @@ export default function ContactPage() {
                       href={s.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center justify-between w-full bg-white rounded-xl px-4 py-3 shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5 focus:outline-none fo[...]
+                      className="flex items-center justify-between w-full bg-white rounded-xl px-4 py-3 shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5 focus:outline-none fo[...]"
                     >
                       <div className="flex items-center gap-3">
                         <div
